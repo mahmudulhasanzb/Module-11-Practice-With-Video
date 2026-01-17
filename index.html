@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <title>Intro To Tailwind CSS</title>
+</head>
+<body>
+  <h1 class="text-7xl bg-linear-[25deg,red_5%,purple_60%,lime_90%,teal]">Intro to Tailwind</h1>
+  <h3 class="text-3xl ">Exploring CSS via Utility Class</h3>
+  <p class="border">This is exciting</p>
+  <p class="border-3 border-blue-200">This is exciting</p>
+  <p class="underline ">This is exciting</p>
+  <p class="underline bg-red-300">This is exciting</p>
+  <p class="underline bg-green-200">This is exciting</p>
+  <p class="underline bg-purple-400">This is exciting</p>
+  <p class="underline">This is exciting</p>
+  <p class="text-center font-bold bg-red-200">I am Exploring Tailwind CSS</p>
+
+  <section>
+    <h3>My section title</h3>
+    <h3 class="text-3xl max-w-2xl h-50 border mb-10">My section title 2</h3>
+    <p class="border pt-10 text-red-700">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Sint quaerat quod quas, dolore autem consequatur labore sequi dolorem maiores asperiores. In iste iusto ex deserunt pariatur! Natus necessitatibus sint debitis perspiciatis possimus voluptatibus inventore, delectus cupiditate, in ipsum praesentium reprehenderit at quae ea cumque sit aperiam voluptates odit itaque ratione consequatur ducimus eius. Iure unde quos beatae accusantium, esse perspiciatis aliquam, dolorum eaque minima dicta consequatur impedit cum incidunt similique est rem quaerat dolores repellat quam doloremque magnam commodi eos odit! Et nam, obcaecati repellendus soluta consequatur omnis maxime repellat rerum illum dolorum libero magnam, accusantium eos saepe beatae nemo.</p>
+  </section>
+
+  <!-- responsive section -->
+   <section class="md:bg-green-500 lg:bg-yellow-400">
+    <h3 class="text-3xl">My Responsive Section</h3>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugiat amet commodi, molestiae suscipit laudantium cum fugit nihil quia debitis, modi facilis adipisci sint laborum. Necessitatibus ex dolor veniam ducimus quis.</p>
+   </section>
+
+   <!-- flex layout -->
+   <section class="lg:flex">
+    <div class="mb-10 w-96 h-32  text-3xl bg-purple-400 border border-4 border-red-900">Item 1</div>
+    <div class="mb-10 w-96 h-32  text-3xl bg-purple-400 border border-4 border-red-900">Item 2</div>
+    <div class="mb-10 w-96 h-32  text-3xl bg-purple-400 border border-4 border-red-900">Item 3</div>
+    <div class="mb-00 w-96 h-32  text-3xl bg-purple-400 border border-4 border-red-900">Item 4</div>
+   </section>
+   <section  class="flex justify-between">
+    <div class="mb-10 w-24 h-24  text-3xl bg-purple-400 border border-4 border-red-900">Item 11</div>
+    <div class="mb-10 w-24 h-24  text-3xl bg-purple-400 border border-4 border-red-900">Item 12</div>
+    <div class="mb-10 w-24 h-24  text-3xl bg-purple-400 border border-4 border-red-900">Item 13</div>
+    <div class="mb-00 w-24 h-24  text-3xl bg-purple-400 border border-4 border-red-900">Item 14</div>
+  </section>
+<!-- grid section -->
+  <section class="grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-x-4 gap-y-8">
+    <div class=" text-3xl bg-pink-300">Box 1</div>
+    <div class="bg-pink-300 text-2xl">Box-1</div>
+    <div class="bg-pink-300 text-2xl">Box-2</div>
+    <div class="bg-pink-300 text-2xl">Box-3</div>
+    <div class="bg-pink-300 text-2xl">Box-4</div>
+    <div class="col-span-2 bg-pink-300 text-2xl">Box-5</div>
+    <div class="bg-pink-300 lg:row-span-4 text-2xl">Box-6</div>
+    <div class="bg-pink-300 text-2xl">Box-7</div>
+    <div class="col-span-3 bg-pink-300 text-2xl">Box-8</div>
+    <div class="bg-pink-300 text-2xl">Box-9</div>
+    <div class="bg-pink-300 text-2xl">Box-10</div>
+    <div class="bg-pink-300 text-2xl">Box-11</div>
+    <div class="bg-pink-300 text-2xl">Box-12</div>
+  </section>
+
+  <section>
+    <h3 class="text-2xl bg-amber-200 animate-bounce ">Some text Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ullam soluta laborum iste delectus at, necessitatibus eos quod fugiat, distinctio natus totam cumque quis quia! Provident voluptate cumque velit voluptates tenetur?</h3>
+  </section>
+</body>
+</html>
